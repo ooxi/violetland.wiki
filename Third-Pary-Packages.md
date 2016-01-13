@@ -1,10 +1,10 @@
 Base packages are:
 
  * source package
- * Windows x86 (XP, Vista, 7)
+ * Windows x86/amd64
  * Mac OS X (10.5 or later)
 
-These packages can be obtained [here](http://code.google.com/p/violetland/downloads/list).
+These packages can be obtained [via GitHub releases](https://github.com/ooxi/violetland/releases).
 
 In additional there is a set of derivative packages for different systems based on releases and SVN:
  * [Ubuntu (playdeb)](http://www.playdeb.net/software/Violetland)
