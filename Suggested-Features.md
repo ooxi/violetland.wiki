@@ -50,3 +50,10 @@ Weapons
 
   * Gattling gun (like minigun in Crimsonland: player speed decreases, but weapon have big holder, high shooting rate and powerfull bullets).
   * Mines.
+
+Build environment
+-----------------
+
+ * Windows executable icon
+ * Windows GUI executable
+ * Reduce `_WIN32` `#ifdef`s
