@@ -54,6 +54,5 @@ Weapons
 Build environment
 -----------------
 
- * Windows executable icon
  * Windows GUI executable
  * Reduce `_WIN32` `#ifdef`s
