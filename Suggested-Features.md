@@ -54,5 +54,5 @@ Weapons
 Build environment
 -----------------
 
- * Windows GUI executable
  * Reduce `_WIN32` `#ifdef`s
+ * Automatically create Ubuntu (at least trusty amd64) packages
